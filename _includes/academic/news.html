@@ -5,7 +5,7 @@
     {% assign paper_count = item.paper_count | default: 1 %}
     <div class="news-row">
       <time datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}:</time>
-      <p><span aria-hidden="true">🎉🎉</span> Our {% if paper_count > 1 %}{{ paper_count }} papers{% else %}paper{% endif %} for <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.venue }}</a> {% if paper_count > 1 %}were{% else %}was{% endif %}{% if item.kind == 'award' %} selected as an{% elsif item.kind == 'oral' %} selected for{% endif %} <strong>{{ item.label }}</strong></p>
+      <p><span aria-hidden="true">🎉🎉</span> Our {% if paper_count == 2 %}two papers{% elsif paper_count > 1 %}{{ paper_count }} papers{% else %}paper{% endif %} for <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.venue }}</a> {% if paper_count > 1 %}were{% else %}was{% endif %}{% if item.kind == 'award' %} selected as an{% elsif item.kind == 'oral' %} selected for{% endif %} <strong>{{ item.label }}</strong></p>
     </div>
     {% endfor %}
   </div>
