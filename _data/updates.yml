@@ -53,7 +53,8 @@
     "venue": "ICASSP 2026",
     "url": "https://2026.ieeeicassp.org/",
     "label": "Oral Presentation!",
-    "kind": "oral"
+    "kind": "oral",
+    "paper_count": 2
   },
   {
     "date": "2026.02",
@@ -67,7 +68,8 @@
     "venue": "ICASSP 2026",
     "url": "https://2026.ieeeicassp.org/",
     "label": "Accepted!",
-    "kind": "accepted"
+    "kind": "accepted",
+    "paper_count": 2
   },
   {
     "date": "2025.11",
@@ -87,6 +89,20 @@
     "date": "2025.10",
     "venue": "BIBM 2025",
     "url": "https://ieeebibm.org/BIBM2025/",
+    "label": "Accepted!",
+    "kind": "accepted"
+  },
+  {
+    "date": "2025.05",
+    "venue": "DLCV 2025",
+    "url": "https://www.icdlcv.org/dlcv-2025/",
+    "label": "Oral Presentation!",
+    "kind": "oral"
+  },
+  {
+    "date": "2025.01",
+    "venue": "DLCV 2025",
+    "url": "https://www.icdlcv.org/dlcv-2025/",
     "label": "Accepted!",
     "kind": "accepted"
   }

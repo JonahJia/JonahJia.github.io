@@ -89,6 +89,32 @@
     "corresponding_author_source": "https://arxiv.org/pdf/2509.17050"
   },
   {
+    "id": "mind-the-parameters",
+    "title": "Mind the Parameters: Lightweight and Efficient Brain Visual Decoding with Shared Tensor Cores",
+    "venue": "NeurIPS 2026",
+    "conference": "Conference on Neural Information Processing Systems",
+    "year": 2026,
+    "featured": false,
+    "authors": [
+      "Haodong Jing",
+      "Panqi Yang",
+      "Rongchao Zhang",
+      "Junhao Jia",
+      "Hoi Leong Lee",
+      "Zhipeng Liu",
+      "Yongqiang Ma",
+      "Nanning Zheng"
+    ],
+    "links": {
+      "Paper": "https://neurips.cc/virtual/2026/poster/154012"
+    },
+    "corresponding_authors": [
+      "Yongqiang Ma",
+      "Nanning Zheng"
+    ],
+    "corresponding_author_source": "Confirmed by Junhao Jia on 2026-11-27"
+  },
+  {
     "id": "dodr",
     "title": "Directed Ordinal Diffusion Regularization for Progression-Aware Diabetic Retinopathy Grading",
     "venue": "MICCAI 2026",
@@ -176,6 +202,33 @@
     "corresponding_author_source": "https://aclanthology.org/2026.findings-acl.789.pdf"
   },
   {
+    "id": "brain-hgcn",
+    "title": "Brain-HGCN: A Hyperbolic Graph Convolutional Network for Brain Functional Network Analysis",
+    "venue": "ICASSP 2026",
+    "conference": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "year": 2026,
+    "featured": false,
+    "authors": [
+      "Junhao Jia",
+      "Yunyou Liu",
+      "Cheng Yang",
+      "Yifei Sun",
+      "Feiwei Qin",
+      "Changmiao Wang",
+      "Yong Peng"
+    ],
+    "badges": [
+      "Oral"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2509.14965"
+    },
+    "corresponding_authors": [
+      "Feiwei Qin"
+    ],
+    "corresponding_author_source": "https://arxiv.org/pdf/2509.14965; Junhao Jia omitted from corresponding-author markers at his request"
+  },
+  {
     "id": "wdt-md",
     "title": "WDT-MD: Wavelet Diffusion Transformers for Microaneurysm Detection in Fundus Images",
     "venue": "AAAI 2026",
@@ -231,5 +284,36 @@
       "Feiwei Qin"
     ],
     "corresponding_author_source": "https://arxiv.org/html/2509.03214v2"
+  },
+  {
+    "id": "mmafn",
+    "title": "MMAFN: Multi-Modal Attention Fusion Network for Attention-Deficit Hyperactivity Disorder Classification",
+    "venue": "DLCV 2025",
+    "conference": "IEEE International Conference on Deep Learning and Computer Vision",
+    "year": 2025,
+    "featured": false,
+    "authors": [
+      "Junhao Jia",
+      "Ruoyu Liang",
+      "Yi Ding",
+      "Chi Zhang",
+      "Yangming Li",
+      "Changmiao Wang",
+      "Feiwei Qin",
+      "Guodao Zhang",
+      "Xinjun Miao",
+      "Ahmed Elazab",
+      "Zhu Zhu"
+    ],
+    "badges": [
+      "Oral"
+    ],
+    "links": {
+      "Paper": "https://ieeexplore.ieee.org/document/11088700/"
+    },
+    "corresponding_authors": [
+      "Changmiao Wang"
+    ],
+    "corresponding_author_source": "Confirmed by Junhao Jia on 2026-11-27"
   }
 ]
