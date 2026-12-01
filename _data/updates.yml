@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026.12",
+    "venue": "AAAI 2027",
+    "url": "https://aaai.org/conference/aaai/aaai-27/",
+    "label": "Accepted!",
+    "kind": "accepted"
+  },
+  {
     "date": "2026.09",
     "venue": "NeurIPS 2026",
     "url": "https://neurips.cc/Conferences/2026",
